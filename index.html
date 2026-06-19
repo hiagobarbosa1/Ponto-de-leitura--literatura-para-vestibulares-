@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteca Vestibular</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="home-page">
+  <div class="page-wrapper">
+
+    <nav class="home-bottom-menu" aria-label="Navegacao principal">
+      <a href="index.html" class="active">Inicio</a>
+      <a href="estante.html">Minha Estante</a>
+      <a href="repertorio.html">Repertórios</a>
+      <a href="questoes.html">Questões</a>
+    </nav>
+
+    <header class="hero" id="topo">
+      <picture>
+        <source media="(max-width: 620px)" srcset="img/bannerMobile.png">
+        <img class="hero-image" src="img/banner-inicio (2).png" alt="Banner de início" />
+      </picture>
+    </header>
+
+    <main>
+
+      <section class="shelf-section">
+        <div class="shelf-carousel">
+          <div class="shelf" role="listbox" aria-label="Carrossel de livros">
+            <div class="book-item" role="option" data-key="marilia">
+              <div class="book-3d">
+                <div class="book-front">
+                  <img src="img/MaríliadeDirceu.jpg" alt="Capa de Marília de Dirceu" />
+                </div>
+              </div>
+            </div>
+            <div class="book-item" role="option" data-key="memorias">
+              <div class="book-3d">
+                <div class="book-front">
+                  <img src="img/MemóriasPóstumasdeBrásCubas.jpg" alt="Capa de Memórias Póstumas" />
+                </div>
+              </div>
+            </div>
+            <div class="book-item" role="option" data-key="cancao">
+              <div class="book-3d">
+                <div class="book-front">
+                  <img src="img/Cançãoparaninarmeninogrande.jpg" alt="Capa de Canção para Ninar Menino Grande" />
+                </div>
+              </div>
+            </div>
+            <div class="book-item" role="option" data-key="iracema">
+              <div class="book-3d">
+                <div class="book-front">
+                  <img src="img/Iracema.jpg" alt="Capa de Iracema" />
+                </div>
+              </div>
+            </div>
+            <div class="book-item" role="option" data-key="quaresma">
+              <div class="book-3d">
+                <div class="book-front">
+                  <img src="img/TristefimdePolicarpoQuaresma.jpg" alt="Capa de Triste Fim de Policarpo Quaresma" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="book-detail-modal hidden" id="bookDetailModal">
+          <div class="book-detail-backdrop" data-book-modal-close></div>
+          <div class="book-detail-card">
+            <button class="modal-close book-detail-close" type="button" aria-label="Fechar detalhes do livro">×</button>
+            <div class="book-detail-top">
+              <div class="book-detail-image">
+                <img src="" alt="Capa do livro" />
+              </div>
+              <div class="book-detail-info">
+                <p class="book-detail-badge">Livro</p>
+                <h2 class="book-detail-title"></h2>
+                <p class="book-detail-author"></p>
+                <p class="book-detail-intro">Veja aqui as informações principais do livro, o enredo, como usá-lo em redações e os temas essenciais.</p>
+              </div>
+              <aside class="book-detail-sidebar">
+                <h4>Você também pode gostar</h4>
+                <div class="book-detail-related"></div>
+              </aside>
+            </div>
+            <div class="book-detail-body">
+              <div class="book-detail-main">
+                <div class="book-detail-section">
+                  <h3>Resumo do enredo</h3>
+                  <p class="book-detail-summary"></p>
+                </div>
+                <div class="book-detail-section">
+                  <h3>Como usar nas redações</h3>
+                  <p class="book-detail-essay"></p>
+                </div>
+                <div class="book-detail-section">
+                  <h3>Temas</h3>
+                  <ul class="book-detail-themes"></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="autores-section" aria-labelledby="autores-title">
+        <div class="autores-header">
+          <h2 id="autores-title">Autores em destaque</h2>
+          <p>Conhe&ccedil;a os escritores por tr&aacute;s das obras da sua biblioteca.</p>
+        </div>
+
+        <div class="autores-grid">
+          <article class="autor-card" data-author-key="tomas" tabindex="0">
+            <div class="autor-avatar">
+              <img src="img/tomás antonio gonzaga.jpg" alt="Tomás Antônio Gonzaga">
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Tom&aacute;s Ant&ocirc;nio Gonzaga</h3>
+                <span>Arcadismo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="autor-card" data-author-key="machado" tabindex="0">
+            <div class="autor-avatar">
+              <img src="img/machado de assis.jpg" alt="Machado de Assis">
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Machado de Assis</h3>
+                <span>Realismo brasileiro</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="autor-card" data-author-key="alencar" tabindex="0">
+            <div class="autor-avatar">
+              <img src="img/jose de alencar.jpg" alt="José de Alencar">
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Jos&eacute; de Alencar</h3>
+                <span>Romantismo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="autor-card" data-author-key="conceicao" tabindex="0">
+            <div class="autor-avatar">
+              <img src="img/conceição evaristo.jpg" alt="Conceição Evaristo">
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Concei&ccedil;&atilde;o Evaristo</h3>
+                <span>Literatura contempor&acirc;nea</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="autor-card" data-author-key="lima" tabindex="0">
+            <div class="autor-avatar">
+              <img src="img/lima barreto.jpg" alt="Lima Barreto">
+            </div>
+            <div class="card-content">
+              <div class="card-header">
+                <h3>Lima Barreto</h3>
+                <span>Pr&eacute;-Modernismo</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="author-detail-modal hidden" id="authorDetailModal">
+          <div class="author-detail-backdrop" data-author-modal-close></div>
+          <div class="author-detail-card">
+            <button class="modal-close author-detail-close" type="button" aria-label="Fechar detalhes do autor">&times;</button>
+            <div class="author-detail-top">
+              <div class="author-detail-image">
+                <img src="" alt="">
+              </div>
+              <div class="author-detail-info">
+                <p class="author-detail-badge">Autor</p>
+                <h2 class="author-detail-name"></h2>
+                <p class="author-detail-period"></p>
+                <p class="author-detail-bio"></p>
+              </div>
+            </div>
+            <div class="author-detail-body">
+              <div>
+                <h3>Obra na biblioteca</h3>
+                <p class="author-detail-work"></p>
+              </div>
+              <div>
+                <h3>Temas principais</h3>
+                <ul class="author-detail-themes"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+ <section class="vestibular-section" id="repertorio">
+  <div class="vestibular-header">
+    <div class="decor-top"></div>
+    <h2>Principais vestibulares</h2>
+  </div>
+
+  <div class="vestibular-cards">
+
+    <div class="vestibular-card">
+      <div class="logo-circle">
+        <img src="img/unicamp.jpg" alt="UNICAMP">
+      </div>
+      <h3>UNICAMP</h3>
+      <div class="line"></div>
+      <p>Uma das melhores universidades da América Latina, referência em ensino, pesquisa e inovação.</p>
+      <a href="#" onclick="abrirVestibular(event, 'unicamp')">Saiba mais →</a>
+    </div>
+
+    <div class="vestibular-card">
+      <div class="logo-circle">
+        <img src="img/fuvest.jpg" alt="FUVEST">
+      </div>
+      <h3>FUVEST</h3>
+      <div class="line"></div>
+      <p>Processo seletivo da USP que valoriza conhecimento, crítica e transformação.</p>
+      <a href="#" onclick="abrirVestibular(event, 'fuvest')">Saiba mais →</a>
+    </div>
+
+    <div class="vestibular-card">
+      <div class="logo-circle">
+        <img src="img/enem.jpg" alt="ENEM">
+      </div>
+      <h3>ENEM</h3>
+      <div class="line"></div>
+      <p>A principal porta de entrada para universidades públicas do país e programas de bolsa.</p>
+      <a href="#" onclick="abrirVestibular(event, 'enem')">Saiba mais →</a>
+    </div>
+
+  </div>
+</section>
+
+<div class="vestibular-modal" id="vestibularModal">
+  <div class="modal-overlay" onclick="fecharVestibular()"></div>
+
+  <div class="vestibular-popup">
+    <button class="fechar-modal" onclick="fecharVestibular()">×</button>
+
+    <div class="modal-topo">
+      <img src="" alt="" class="modal-logo" id="modalLogo">
+
+      <div>
+        <h2 id="modalTitulo"></h2>
+        <h4 id="modalSubtitulo"></h4>
+        <span class="linha-modal"></span>
+      </div>
+    </div>
+
+    <div class="modal-info">
+      <div>
+        <span></span>
+        <h3>Datas principais</h3>
+        <p id="modalDatas"></p>
+      </div>
+
+      <div>
+        <span></span>
+        <h3>Modalidade</h3>
+        <p id="modalModalidade"></p>
+      </div>
+
+      <div>
+        <span></span>
+        <h3>Local</h3>
+        <p id="modalLocal"></p>
+      </div>
+
+      <div>
+        <span></span>
+        <h3>Sobre o vestibular</h3>
+        <p id="modalSobre"></p>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="livros-recomendados">
+      <h3>Livros recomendados</h3>
+      <p>Obras cobradas ou indicadas para esse vestibular.</p>
+
+      <div class="livros-modal" id="modalLivros"></div>
+    </div>
+  </div>
+</div>
+
+<section class="comentarios-section" aria-labelledby="comentarios-title">
+  <div class="comentarios-header">
+    <div class="decor-top"></div>
+    <h2 id="comentarios-title">Coment&aacute;rios de leitura</h2>
+    <p>Percep&ccedil;&otilde;es r&aacute;pidas para transformar cada obra em repert&oacute;rio.</p>
+  </div>
+
+  <div class="comentarios-cards">
+    <article class="comentario-card">
+      <div class="comentario-visual" aria-hidden="true">
+        <img src="img/c1.jpg" alt="">
+      </div>
+      <div class="comentario-texto">
+        <h3>Mar&iacute;lia de Dirceu</h3>
+        <p>Leitura po&eacute;tica e delicada. O ritmo das liras funciona bem para comparar linguagem cl&aacute;ssica, sentimento e idealiza&ccedil;&atilde;o.</p>
+      </div>
+    </article>
+
+    <article class="comentario-card">
+      <div class="comentario-visual" aria-hidden="true">
+        <img src="img/c2.jpg" alt="">
+      </div>
+      <div class="comentario-texto">
+        <h3>Mem&oacute;rias P&oacute;stumas de Br&aacute;s Cubas</h3>
+        <p>A ironia ajuda a discutir apar&ecirc;ncias sociais, vaidade e contradi&ccedil;&otilde;es humanas com muita for&ccedil;a argumentativa.</p>
+      </div>
+    </article>
+
+    <article class="comentario-card">
+      <div class="comentario-visual" aria-hidden="true">
+        <img src="img/c3.jpg" alt="">
+      </div>
+      <div class="comentario-texto">
+        <h3>Triste Fim de Policarpo Quaresma</h3>
+        <p>O conflito entre ideal e realidade abre caminho para temas sobre cidadania, nacionalismo e desigualdade no Brasil.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+      <footer class="site-footer">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <div class="footer-brand-heading">
+              <img src="img/logo.jpg" alt="Logo Ponto da Leitura" class="footer-brand-logo">
+            </div>
+            <p>Livros que conectam.<br>Hist&oacute;rias que <strong>ficam.</strong></p>
+            <div class="footer-social" aria-label="Redes sociais">
+              <a href="#" aria-label="Instagram"><img src="img/Instagram.jpg" alt=""></a>
+              <a href="#" aria-label="YouTube"><img src="img/youtuber.jpg" alt=""></a>
+              <a href="#" aria-label="WhatsApp"><img src="img/Whatsapp.jpg" alt=""></a>
+            </div>
+          </div>
+
+          <nav class="footer-column" aria-label="Navega&ccedil;&atilde;o">
+            <h3>Navega&ccedil;&atilde;o</h3>
+            <a href="index.html">In&iacute;cio</a>
+            <a href="estante.html">Minha Estante</a>
+            <a href="repertorio.html">Repert&oacute;rios</a>
+            <a href="questoes.html">Quest&otilde;es</a>
+          </nav>
+
+          <div class="footer-newsletter">
+            <h3>Fique por dentro</h3>
+            <p>Acompanhe nossas novidades e encontre sua pr&oacute;xima grande hist&oacute;ria.</p>
+            <div class="footer-newsletter-social" aria-label="Redes sociais">
+              <a href="#" aria-label="Instagram"><img src="img/Instagram.jpg" alt=""></a>
+              <a href="#" aria-label="YouTube"><img src="img/youtuber.jpg" alt=""></a>
+              <a href="#" aria-label="WhatsApp"><img src="img/Whatsapp.jpg" alt=""></a>
+            </div>
+            <img src="img/mascote.jpg" alt="Mascote da biblioteca" class="footer-mascote">
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-copy-new">
+            <span>&copy; 2026 Ponto da Leitura. Feito para leituras que viram argumento.</span>
+          </div>
+          <nav class="footer-legal" aria-label="Links legais">
+            <a href="#">Sobre o projeto</a>
+            <a href="#">Termos de uso</a>
+            <a href="#">Pol&iacute;tica de privacidade</a>
+          </nav>
+          <img src="img/logo.jpg" alt="" class="footer-mark" aria-hidden="true">
+        </div>
+        <p class="footer-copy">© 2026 Ponto da Leitura. Literatura brasileira, repertórios e prática para estudar com clareza</p>
+      </footer>
+    </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
